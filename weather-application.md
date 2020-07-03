@@ -69,19 +69,22 @@
 
 ## Outputs
 
+### Mongodb database
+
+![](https://github.com/pranaykrishna1/WeatherApplication/blob/master/Documents/output2.png)
+
 ### Login page 
 
+![](https://github.com/pranaykrishna1/WeatherApplication/blob/master/Documents/output3.png)
 
 ### Register page 
 
-
-
-### Home Page 
-
+![](https://github.com/pranaykrishna1/WeatherApplication/blob/master/Documents/output1.png)
 
 
 ### Weather Information
 
+![](https://github.com/pranaykrishna1/WeatherApplication/blob/master/Documents/output5.png)
 
 
 
